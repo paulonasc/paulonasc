@@ -1,13 +1,12 @@
-Hey, I’m Paulo Nascimento @paulonasc
-- building
-- prev YC founder, founding AI @ Ravenna AI ($15m seed), applied ai @ auth0/okta 
-- 📍 Based in Seattle, WA
-- 🎓 B.S. in Computer Science from the University of Washington.
+hey, i'm paulo.
 
-Passionate entrepreneur & engineer who loves building products at scale.
-Building in AI & data.
+i like working on hard technical problems at the intersection of AI, distributed systems, and security.
 
-- 📫 For contact info please visit: [paulo.fyi](https://www.paulo.fyi)
+- currently: staff AI engineer @ legal startup
+- previously: YC founder, founding AI engineer @ Ravenna ($15M seed), applied AI @ Auth0/Okta
+- computer science @ University of Washington
+
+contact info: [paulo.fyi](https://www.paulo.fyi)
 <!---
 paulonasc/paulonasc is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
